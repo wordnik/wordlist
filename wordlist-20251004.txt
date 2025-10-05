@@ -143868,6 +143868,7 @@
 "refaced"
 "refaces"
 "refacing"
+"refactor"
 "refall"
 "refallen"
 "refalling"
